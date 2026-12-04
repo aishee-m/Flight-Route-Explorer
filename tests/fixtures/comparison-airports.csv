@@ -1,0 +1,5 @@
+1,"Alpha, International","Alpha","Test","AAA","XAAA",0,178,0,0,"U","Etc/UTC","airport","Test"
+2,"Bravo","Bravo","Test","BBB","XBBB",5,180,0,0,"U","Etc/UTC","airport","Test"
+3,"Charlie","Charlie","Test","CCC","XCCC",0,179,0,0,"U","Etc/UTC","airport","Test"
+4,"Delta","Delta","Test","DDD","XDDD",0,-178,0,0,"U","Etc/UTC","airport","Test"
+5,"Echo","Echo","Test","EEE","XEEE",0,-179,0,0,"U","Etc/UTC","airport","Test"

@@ -1,0 +1,8 @@
+/build/
+/out/
+/.vs/
+/output-worldmap.png
+CMakeUserPresets.json
+*.o
+*.obj
+*.exe
