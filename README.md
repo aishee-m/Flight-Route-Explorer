@@ -1,4 +1,4 @@
-# Graphical World Map
+# Flight Route Explorer ap
 
 A C++ flight-network explorer that compares the fewest-stop route with the shortest-distance route and renders the network as a world map.
 
