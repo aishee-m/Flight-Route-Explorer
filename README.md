@@ -85,6 +85,8 @@ The original CS 225 team project loaded the OpenFlights data into a graph, imple
 
 The regression fixture puts two competing routes across the antimeridian. It checks that BFS and Dijkstra choose different paths when the objectives disagree, that edges stay directed, and that an origin-to-origin query returns zero legs.
 
+[![Architecture diagram of aishee-m/flight-route-explorer](https://gitdiagram.com/aishee-m/flight-route-explorer/diagram.png)](https://gitdiagram.com/aishee-m/flight-route-explorer?utm_source=readme&utm_medium=picture)
+
 ## Credits and data
 
 **Original CS 225 team:** Aishee Mondal, Sanjana Pingali, Jeep Kaewla, and Sreenidhi Vijayaraghavan. The team developed the project collaboratively in a shared terminal. The original presentation and report cover the course implementation, including its pixel-based distance metric. [Team presentation](https://www.youtube.com/watch?v=app6GvAOswA) · [Course report](docs/archive/RESULTS.pdf)
